@@ -46,7 +46,7 @@ jobs:
 
       # get repository's content
       - name: "Setup: checkout"
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # use official Action (must run before "terraform fmt": ubuntu-latest no longer ships Terraform)
       - name: "Setup: Terraform"
