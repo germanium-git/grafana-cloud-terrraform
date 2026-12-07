@@ -133,7 +133,7 @@ jobs:
 
       - name: Comment Apply
         id: comment-apply
-        uses: peter-evans/create-or-update-comment@v4
+        uses: peter-evans/create-or-update-comment@v5
         with:
           token: ${{ github.token }}
           issue-number: ${{ steps.findpr.outputs.pr }}
